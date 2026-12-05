@@ -10,7 +10,7 @@ Práctica integradora de la UD2. Proyecto Intermodular, 1.º de DAW.
 
 ## Entrega
 
-- Tablero de GitHub Projects (pegar aquí el enlace de la vista Board).
+- [Tablero de GitHub Projects](https://github.com/users/tricarloski/projects/1/views/1)
 - [Práctica en Word](Practica_1_Elx_Digital.docx)
 - [Backlog inicial](backlog.md)
 - [Acta del sprint 1](acta-sprint-1.md)
