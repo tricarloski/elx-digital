@@ -1,12 +1,10 @@
 # Acta del sprint 1
 
-Fecha de reunión [completar].
+Fecha de reunión [completar en equipo].
 
-Borrador para revisar en equipo. Actualizad la tabla según lo que se haya hecho.
-
-| Apartado | Redacción propuesta |
+| Apartado | Acuerdo o estado |
 | --- | --- |
-| Objetivo | Organizar el equipo y dejar preparado el flujo de trabajo de Elx Digital. |
-| Qué se ha terminado | Se ha preparado el backlog inicial con responsables, sprints y estimaciones. También se ha redactado una propuesta de rotación y de Definición de Hecho. |
-| Qué queda pendiente | Crear o vincular el tablero en GitHub Projects, cargar las tarjetas, añadir el enlace al README y confirmar el reparto de roles entre los tres. |
-| Compromiso de mejora | Al empezar la siguiente sesión, cada responsable actualizará el estado de su tarjeta activa. Diego comprobará durante la puesta en común que todas las tarjetas en curso tienen responsable y que los bloqueos están anotados. |
+| Objetivo | Organizar el equipo y dejar en marcha el tablero de Elx Digital. |
+| Qué se ha terminado | El repositorio y el tablero están creados y vinculados. El README enlaza al tablero. Hay 17 tarjetas con sprint y estimación en horas. El README recoge una propuesta de rotación y la Definición de Hecho. |
+| Qué queda pendiente | Vincular las cuentas de Diego y Alejandro a sus tarjetas y confirmar en equipo los acuerdos y la fecha de esta acta. |
+| Compromiso de mejora propuesto | Al empezar la siguiente sesión, cada responsable actualizará el estado de su tarjeta activa. Diego comprobará que las tarjetas en curso tienen responsable y que los bloqueos están anotados. |
